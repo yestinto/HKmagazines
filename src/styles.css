@@ -1,0 +1,278 @@
+/* Global page styles. Keep these simple so beginners can experiment safely. */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #162033;
+  background: #f5f0e8;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: 0;
+}
+
+.app-shell {
+  min-height: 100vh;
+}
+
+.top-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 32px;
+  background: #ffffff;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.logo-button {
+  font-weight: 800;
+  color: #c9184a;
+  background: transparent;
+}
+
+.nav-links {
+  display: flex;
+  gap: 10px;
+}
+
+.nav-links button,
+.preset-row button,
+.mock-actions button {
+  padding: 10px 14px;
+  border-radius: 999px;
+  color: #162033;
+  background: #f0e2d2;
+}
+
+.home-page,
+.editor-page {
+  width: min(1180px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 42px 0;
+}
+
+.hero-card {
+  padding: 56px;
+  border-radius: 28px;
+  color: #ffffff;
+  background: radial-gradient(circle at top left, #ff4d6d, transparent 35%), linear-gradient(135deg, #15162c, #2f195f);
+}
+
+.hero-card h1 {
+  max-width: 720px;
+  margin: 0;
+  font-size: clamp(2.4rem, 8vw, 5rem);
+  line-height: 0.95;
+}
+
+.hero-card p {
+  max-width: 620px;
+  font-size: 1.1rem;
+}
+
+.primary-button {
+  margin-top: 18px;
+  padding: 14px 20px;
+  border-radius: 12px;
+  font-weight: 700;
+  color: #161616;
+  background: #ffd166;
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 22px;
+}
+
+.feature-grid div,
+.editor-panel,
+.preview-panel {
+  padding: 24px;
+  border-radius: 22px;
+  background: #ffffff;
+  box-shadow: 0 10px 26px rgba(49, 31, 13, 0.08);
+}
+
+.editor-page {
+  display: grid;
+  grid-template-columns: 1fr 460px;
+  gap: 24px;
+  align-items: start;
+}
+
+.section-heading h1 {
+  margin-top: 0;
+}
+
+.preset-row,
+.mock-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 16px 0 22px;
+}
+
+.editor-panel label {
+  display: grid;
+  gap: 7px;
+  margin-bottom: 14px;
+  font-weight: 700;
+}
+
+.editor-panel input,
+.editor-panel textarea,
+.editor-panel select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #dacdbd;
+  border-radius: 12px;
+  color: #162033;
+  background: #fffdf9;
+}
+
+.editor-panel textarea {
+  min-height: 86px;
+  resize: vertical;
+}
+
+.preview-panel {
+  position: sticky;
+  top: 20px;
+}
+
+.magazine-cover {
+  position: relative;
+  min-height: 650px;
+  overflow: hidden;
+  padding: 28px;
+  border-radius: 16px;
+  color: #ffffff;
+  box-shadow: inset 0 0 0 4px rgba(255, 255, 255, 0.25);
+}
+
+/* This circle is a fake portrait area for the cover person. */
+.magazine-cover::before {
+  content: '';
+  position: absolute;
+  right: -32px;
+  bottom: 120px;
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.cover-topline {
+  font-weight: 800;
+  text-align: right;
+  text-transform: uppercase;
+}
+
+.magazine-cover h2 {
+  margin: 16px 0 6px;
+  font-size: 4rem;
+  line-height: 0.88;
+  letter-spacing: -0.08em;
+  text-transform: uppercase;
+}
+
+.cover-subtitle {
+  max-width: 260px;
+  font-weight: 700;
+}
+
+.cover-person-card {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 6px;
+  width: 70%;
+  margin: 180px 0 28px;
+  padding: 16px;
+  border: 3px solid;
+  border-radius: 16px;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.cover-person-card span {
+  font-size: 0.76rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.cover-person-card strong {
+  font-size: 2rem;
+}
+
+.magazine-cover h3 {
+  position: relative;
+  z-index: 1;
+  max-width: 360px;
+  margin: 0 0 20px;
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.cover-articles {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 10px;
+  padding: 0;
+  list-style: none;
+}
+
+.cover-articles li {
+  padding-left: 12px;
+  border-left: 5px solid;
+  font-weight: 700;
+}
+
+@media (max-width: 900px) {
+  .feature-grid,
+  .editor-page {
+    grid-template-columns: 1fr;
+  }
+
+  .preview-panel {
+    position: static;
+  }
+}
+
+@media (max-width: 560px) {
+  .top-nav,
+  .nav-links {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .hero-card {
+    padding: 32px;
+  }
+
+  .magazine-cover h2 {
+    font-size: 3rem;
+  }
+}
